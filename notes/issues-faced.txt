@@ -1,0 +1,1 @@
+Encountered temporary API rate limit errors during execution due to shared OpenAI trial credits.

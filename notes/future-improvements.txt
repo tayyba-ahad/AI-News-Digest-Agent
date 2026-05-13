@@ -1,0 +1,4 @@
+- Add WhatsApp integration
+- Add PDF export
+- Add scheduled automation
+- Add filtering for top headlines
